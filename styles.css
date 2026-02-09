@@ -1,0 +1,18 @@
+img{
+    width: 100px;
+}
+@keyframes arrow{
+
+   /* from{left: 0;}
+    to{left: 400px;} */
+
+    0% {translate: 0; rotate: y 0deg ; }
+    50% { translate: 1800px; rotate: y 0deg; }
+    51% { translate: 1800px; rotate: y 180deg; }
+    100% { translate: 0; rotate: y 180deg;}
+
+}
+.arrow{
+    position: relative;
+    animation: arrow 9.5s linear infinite;
+}
